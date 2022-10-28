@@ -1,4 +1,4 @@
-import {CrudOptions, AddReq, DelReq, EditReq, dict } from '@fast-crud/fast-crud';
+import {CrudOptions, AddReq, DelReq, EditReq, dict,CrudExpose } from '@fast-crud/fast-crud';
 import _ from 'lodash-es';
 
 interface CreateCrudOptionsTypes {
@@ -6,7 +6,7 @@ interface CreateCrudOptionsTypes {
 }
 
 //此处为crudOptions配置
-export const createCrudOptions = function (prop?: CrudOptions): CreateCrudOptionsTypes {
+export const createCrudOptions = function ({crudExpose}: {crudExpose: CrudExpose}): CreateCrudOptionsTypes {
 	//本地模拟后台crud接口方法 ----开始
 	const records = [
 		{
