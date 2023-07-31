@@ -134,10 +134,10 @@ const handleLoadNode = (node: Node, resolve: Function) => {
 /**
  * 部门的点击事件
  */
-const handleNodeClick = (data: TreeItemType, node: Node) => {
-	treeSelectDept.value = data;
+const handleNodeClick = (record: TreeItemType, node: Node) => {
+	treeSelectDept.value = record;
 	treeSelectNode.value = node;
-	emit('treeClick', data.id);
+	emit('treeClick', record.id);
 };
 
 /**
